@@ -52,7 +52,7 @@ if (isset($_SESSION['user_id'], $_SESSION['role']) && in_array($_SESSION['role']
 
         <div class="mt-3 text-xs flex justify-between items-center text-[#1F7A4D]">
           <p>Sudah punya akun?</p>
-          <a href="login_user.php" class="py-2 px-5 bg-white border rounded-xl hover:scale-110 duration-300">Login</a>
+          <a href="auth_user.php" class="py-2 px-5 bg-white border rounded-xl hover:scale-110 duration-300">Login</a>
         </div>
       </div>
 

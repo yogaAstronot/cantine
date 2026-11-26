@@ -26,7 +26,7 @@ if (isset($_SESSION['UserID'], $_SESSION['Role'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cantine | Pesan makanan kantin sekolah tanpa antre</title>
-    <link href="Assets/css/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="Assets/css/output.css">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="Assets/css/struk.css">
     <link rel="stylesheet" href="Assets/css/slider.css">
@@ -84,14 +84,13 @@ if (isset($_SESSION['UserID'], $_SESSION['Role'])) {
                     <a href="../cantine/Frontend/auth/auth_user.php" class="rounded-xl bg-[#1F7A4D] px-6 py-3.5 text-center font-semibold text-white shadow-sm hover:bg-[#17603C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F7A4D]">
                         Daftar dan mulai pesan
                     </a>
-                    <a href="menu.php" class="rounded-xl border-2 border-[#17261F] px-6 py-3.5 text-center font-semibold hover:bg-[#17261F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#17261F]">
-                        Lihat menu
+                    <a href="#map" class="rounded-xl border-2 border-[#17261F] px-6 py-3.5 text-center font-semibold hover:bg-[#17261F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#17261F]">
+                        Lihat map
                     </a>
                 </div>
             </div>
 
             <div>
-                <div></div>
                 <div class="tilt" id="nota">
                     <div class="slot"></div>
                     <div class="out ">
@@ -116,8 +115,6 @@ if (isset($_SESSION['UserID'], $_SESSION['Role'])) {
             </div>
 
         </section>
-
-
 
         <section>
             <div class="carousel2">
@@ -167,22 +164,24 @@ if (isset($_SESSION['UserID'], $_SESSION['Role'])) {
             </div>
         </section>
 
+        
+
         <section id="cara-pesan" class="scroll-mt-20 bg-white py-14 md:py-20">
             <div class="mx-auto max-w-6xl px-4 sm:px-6">
                 <h2 class="max-w-xl text-3xl font-extrabold tracking-tight sm:text-4xl">Pesan dalam tiga langkah</h2>
 
                 <ol class="mt-10 grid gap-6 md:grid-cols-3">
-                    <li class="rounded-2xl bg-[#F6FAF4] p-6">
+                    <li class="rounded-2xl p-6 bg-[#F6FAF4] hover:bg-green-200">
                         <span class="grid h-10 w-10 place-items-center rounded-full bg-[#1F7A4D] font-bold text-white">1</span>
                         <h3 class="mt-4 text-xl font-bold">Pilih menu</h3>
                         <p class="mt-2 leading-relaxed text-[#17261F]/75">Lihat menu dari semua kios, lengkap dengan harga, foto, dan stok yang tersisa.</p>
                     </li>
-                    <li class="rounded-2xl bg-[#F6FAF4] p-6">
+                    <li class="rounded-2xl bg-[#F6FAF4] p-6  hover:bg-green-200">
                         <span class="grid h-10 w-10 place-items-center rounded-full bg-[#1F7A4D] font-bold text-white">2</span>
                         <h3 class="mt-4 text-xl font-bold">Checkout</h3>
                         <p class="mt-2 leading-relaxed text-[#17261F]/75">Masukkan ke keranjang, cek total belanja, lalu kirim pesananmu ke penjual.</p>
                     </li>
-                    <li class="rounded-2xl bg-[#F6FAF4] p-6">
+                    <li class="rounded-2xl bg-[#F6FAF4] p-6  hover:bg-green-200">
                         <span class="grid h-10 w-10 place-items-center rounded-full bg-[#1F7A4D] font-bold text-white">3</span>
                         <h3 class="mt-4 text-xl font-bold">Ambil pesanan</h3>
                         <p class="mt-2 leading-relaxed text-[#17261F]/75">Saat status berubah menjadi selesai, datang ke kios dan ambil makananmu.</p>
@@ -191,11 +190,21 @@ if (isset($_SESSION['UserID'], $_SESSION['Role'])) {
             </div>
         </section>
 
-        <section id="menu" class="mx-auto max-w-6xl scroll-mt-20 px-4 py-14 sm:px-6 md:py-20">
-            <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-                <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Menu yang sering dipesan</h2>
-            </div>
-        </section>
+        <section id="map" class="mx-auto max-w-6xl scroll-mt-20 px-4 py-14 sm:px-6 md:py-20">
+    <div class="grid gap-6 lg:grid-cols-5">
+
+        <div class="flex flex-col justify-center rounded-2xl bg-[#1E3B2F] p-8 text-[#F6FAF4] lg:col-span-2">
+            <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Denah smkn 11 untuk mencari kantin</h2>
+            <p class="mt-4 max-w-[40ch] leading-relaxed text-[#F6FAF4]/80">
+                Lihat letak kantin dan kios di area sekolah, jadi kamu tahu ke mana harus pergi saat mengambil pesanan.
+            </p>
+        </div>
+        <div class="overflow-hidden rounded-2xl border border-[#17261F]/10 bg-white p-2 lg:col-span-3">
+            <img src="Assets/image/peta.png" alt="Denah sekolah" class="h-full w-full object-contain">
+        </div>
+
+    </div>
+</section>
 
         <section>
         </section>
@@ -245,6 +254,7 @@ if (isset($_SESSION['UserID'], $_SESSION['Role'])) {
     </footer>
 
 
+    <script src="Assets/js/button_mobile.js"></script>
     <script src="Assets/js/transisi.js"></script>
 </body>
 

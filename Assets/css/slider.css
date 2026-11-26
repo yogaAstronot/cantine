@@ -1,9 +1,11 @@
 .carousel {
     margin-left: 10%;
     width: 80%;
-    border: 5px solid white;
+    border: 5px solid #F6FAF4;
     display: flex;
-    overflow-x: auto;
+    overflow: clip;
+    user-select: none;
+    pointer-events: none;
     gap: 1em;
 }
 
@@ -22,7 +24,7 @@
 .card {
     flex: 0 0 10em;
     height: 5em;
-    background: white;
+    background: #F6FAF4;
     font-size: 20px;
     border-radius: .2em;
     text-align: center;
@@ -46,8 +48,9 @@
     width: 80%;
     border: 5px solid white;
     display: flex;
-    overflow-x: auto;
-    gap: 1em;
+ overflow: clip;
+    user-select: none;
+    pointer-events: none;    gap: 1em;
 }
 
 .carousel2::-webkit-scrollbar {
