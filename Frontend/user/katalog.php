@@ -220,8 +220,8 @@ $input = 'w-full rounded-lg border border-slate-200 bg-white px-3 py-2.5 focus:o
             <span><?= (int)$jumlah_item ?> item, <?= rp($TotalHarga) ?></span>
         </a>
     <?php endif; ?>
-
     <?php require_once '../layout/footer.php'; ?>
+    
 </body>
 
 </html>
